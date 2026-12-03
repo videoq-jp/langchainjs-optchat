@@ -8,8 +8,8 @@
     "check": "tsc --noEmit"
   },
   "dependencies": {
-    "@earendil-works/pi-ai": "1.5.2",
-    "@earendil-works/pi-durable": "1.5.2",
+    "@earendil-works/pi-ai": "1.6.1",
+    "@earendil-works/pi-durable": "1.6.1",
     "agents": "0.34.0",
     "pi-optchat": "file:../..",
     "typebox": "1.4.7"
